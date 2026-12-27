@@ -1,3 +1,5 @@
+import {withBase} from '../utils/assetPath';
+
 export type PageRoute =
   | 'overview'
   | 'projects'
@@ -110,7 +112,7 @@ export interface PortraitItem {
   aspectClass: string;
 }
 
-export const RESUME_URL = '/assets/aistudio/Nitin__Kumar__Resume_af2b949a.pdf';
+export const RESUME_URL = withBase('/assets/aistudio/Nitin__Kumar__Resume_af2b949a.pdf');
 export const RESUME_DOWNLOAD_NAME = 'Nitin_Kumar_Resume.pdf';
 
 export const PROFILE = {
