@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nitin Kumar — Full Stack Java Developer Portfolio</title>
+    <meta name="description" content="Dark-mode developer portfolio for Nitin Kumar showcasing Java, Spring Boot, React.js, and SQL full-stack engineering projects, experience, certifications, and resume download." />
+    <meta property="og:title" content="Nitin Kumar — Full Stack Java Developer Portfolio" />
+    <meta property="og:description" content="Dark-mode developer portfolio for Nitin Kumar showcasing Java, Spring Boot, React.js, and SQL full-stack engineering projects, experience, certifications, and resume download." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nk-theme');
+          var isDark = saved ? saved === 'dark' : true;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 antialiased transition-colors duration-200 dark:bg-[#05070A] dark:text-[#F1F5F9] selection:bg-[#2563EB]/30 selection:text-slate-900 dark:selection:bg-[#2563EB]/40 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
